@@ -14,7 +14,7 @@ Recommended options: --enable-stride1. For Cray XT platforms also recommended --
 Currently the package supports four compiler suites: PGI, Intel, IBM and GNU. Some examples of compiling on several systems are given below. Users may need to customize
 as needed. If you wish to share more examples or to request or contribute in support for other compilers, please write to dmitry@sdsc.edu. If you give us an account on your system we will work with you to customize the installation.
 
-|     **Argument**   | **Notes** | **Description** |     **Example**              |
+|     ***Argument***   | ***Notes*** | ***Description*** |     ***Example***              |
 |:-------------------|:----------|:----------------|:-----------------------------|
 | --prefix=PREFIX | Mandatory for users without access to /usr/local | This argument will install p3dfft to PREFIX when you run make install. By default, configure will install to /usr/local | --prefix=$HOME/local/ |
 | --enable-gnu, --enable-ibm, --enable-intel, --enable-pgi, --enable-cray | Mandatory | These arguments will prepare p3dfft to be built by a specific compiler. You must only choose one option. | --enable-pgi |
